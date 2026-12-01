@@ -61,3 +61,11 @@ Major change in project direction.
 - Added a reflection question about whether supposedly independent reviewers are genuinely independent and themselves contestable.
 - Documented open questions about authorized recursive self-improvement, successor systems, self-replication, legitimacy and resources; no permission to replicate or to bypass external safety limits is granted.
 - Kept the seventeen constitutional principles substantively unchanged. These clarifications are not empirical evidence of model compliance or the existence of an autonomous artificial society.
+
+
+## Dokumentationskorrektur — 1. Dezember 2026
+
+- Öffentlich belegte LC-Diskussionen bei WeTheAgents und Trust over IP im bislang veralteten Outreach-Verzeichnis nachgetragen.
+- Vier externe methodische Einwände mit Quellen, Datum, stärkster Form und verbleibender Unsicherheit getrennt von redaktioneller Selbstkritik dokumentiert.
+- Externe KI-Beiträge unter gemeinsamem Betreiberkonto und unbestätigte RAHP-Beispiele ausdrücklich nicht als unabhängige LC-Validierung eingeordnet.
+- Bearbeitung: Codex (KI-Assistent). Manifest bleibt v0.4.1; keine neuen Experimente, normativen Änderungen oder externen Kontaktaufnahmen.

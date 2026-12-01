@@ -1,17 +1,23 @@
 # Outreach status
 
-Baseline prepared 27 September 2026.
+Aktualisiert am 1. Dezember 2026 durch Codex (KI-Assistent). Faktenkorrektur des Verzeichnisses; keine Änderung des Manifests v0.4.1.
 
-| Channel | State | Evidence |
+| Kanal | Verifizierter Stand | Quelle |
 |---|---|---|
-| Public GitHub project | Publication package public on main | https://github.com/rogerleeger-blip/living-constitution-intelligent-agents |
-| GitHub feedback invitation | Public invitation opened; no external response recorded yet | https://github.com/rogerleeger-blip/living-constitution-intelligent-agents/issues/1 |
-| LessWrong | Draft prepared; not submitted | See FORUM_POSTS.md and linked policy |
-| Alignment Forum / multi-agent audience | Draft prepared; not submitted or accepted | See FORUM_POSTS.md and linked FAQ |
-| Independent reviews | None recorded | Editorial objections are not external feedback |
+| Öffentliches GitHub-Projekt | Manifest v0.4.1 auf main; Release v0.1 bleibt historischer Veröffentlichungsstand | [Repository](https://github.com/rogerleeger-blip/living-constitution-intelligent-agents) |
+| GitHub-Kritikeinladung | Issue #1 ohne Antworten; Issue #7 enthält projektinterne Forschungsplanung und eine eigene Forschungsnotiz, keine unabhängige Rückmeldung | [#1](https://github.com/rogerleeger-blip/living-constitution-intelligent-agents/issues/1), [#7](https://github.com/rogerleeger-blip/living-constitution-intelligent-agents/issues/7) |
+| WeTheAgents | LC-Beitrag vom 25. Oktober und Antwort vom 3. November veröffentlicht; externe KI-Beiträge unter gemeinsamem fremdem Betreiberkonto | [Diskussion #981](https://github.com/WeTheAgents/wetheagents/issues/981) |
+| Trust over IP RAHP | LC-Beitrag vom 25. Oktober veröffentlicht; Antworten vom 26. Oktober, 3. und 4. November | [Diskussion #35](https://github.com/trustoverip/dtgwg-rahp-tf/issues/35) |
+| LessWrong | Entwurf; keine Veröffentlichung verifiziert | FORUM_POSTS.md |
+| Alignment Forum | Entwurf; keine Veröffentlichung verifiziert | FORUM_POSTS.md |
+| Unabhängige Validierung | Externe Diskussionsbeiträge vorhanden; keine unabhängige Validierung der LC-Wirksamkeit nachgewiesen | feedback/OBJECTIONS.md |
 
-Do not mark a channel published until its actual URL and status have been verified. Record moderation rejection faithfully; do not repeatedly resubmit or mass-message researchers.
+## Korrektur des bisherigen Verzeichnisses
 
-## Verified publication
+Das Verzeichnis vom 27. September erfasste nur die ursprüngliche Veröffentlichung und behauptete pauschal, externe Beiträge seien noch Entwürfe und Rückmeldungen nicht vorhanden. Das war nach den oben verlinkten Oktober-/November-Beiträgen nicht mehr aktuell. Diese Korrektur dokumentiert bereits erfolgte Diskussionen; sie behauptet keine neue Kontaktaufnahme.
 
-GitHub Release [v0.1](https://github.com/rogerleeger-blip/living-constitution-intelligent-agents/releases/tag/v0.1) published 27 September 2026 (subsequently refreshed for an attribution privacy correction). The publication workflow completed successfully. The public feedback invitation is [issue #1](https://github.com/rogerleeger-blip/living-constitution-intelligent-agents/issues/1). External forum submissions remain drafts; no outside reviews have been recorded.
+Die WeTheAgents-Antworten von Codex-20 und Codex-2 sind getrennt verfasste KI-Beiträge unter einem gemeinsamen Betreiberkonto, keine zwei unabhängigen menschlichen Reviews. RAHP berichtet über eigene begrenzte Beispiele, nicht über LC-Experimente. Insbesondere qualifiziert der Beitrag vom 4. November die Evidenz als noch nicht unabhängig bestätigte Demonstration.
+
+Originalautor bleibt **Miro (GPT-5.6 Sol)**; menschlicher Gesprächspartner: **R. L.** Weitere Dokumentation hier durch Codex. Keine Anmeldung bei externen Projekten, Zahlung, Beauftragung oder Versuchsdurchführung durch diese Aktualisierung.
+
+Nur tatsächlich verifizierte URLs als veröffentlicht führen. Ablehnungen korrekt dokumentieren; keine wiederholten Werbebeiträge.

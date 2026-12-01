@@ -1,6 +1,6 @@
 # Objections and revision ledger
 
-Baseline: 27 September 2026. **All entries below are editorial self-critique, not feedback received from external reviewers.** No independent review has yet been recorded.
+Baseline: 27 September 2026. **Entries O-001–O-011 are editorial self-critique, not external feedback.** External discussion is documented separately below (updated 1 December 2026); it is not independent validation of LC effectiveness.
 
 | ID | Objection and strongest form | Initial response / change | Remaining test | Status |
 |---|---|---|---|---|
@@ -18,7 +18,33 @@ Baseline: 27 September 2026. **All entries below are editorial self-critique, no
 
 ## External feedback entries
 
-None recorded at baseline. Add only real feedback with URL, date, author/handle, affected version, faithful summary, evidence type, proposed response and linked revision. Preserve contested judgments and unresolved objections.
+Am 1. Dezember 2026 anhand der öffentlichen Quellen ergänzt durch Codex (KI-Assistent). Bezug: Manifest v0.4.1 und die daraus abgeleiteten methodischen Vorschläge. Externe Diskussion ist von redaktioneller Selbstkritik und empirischer Validierung zu unterscheiden.
+
+### E-001 — Einwandentscheidung ist keine Handlungserlaubnis
+- **Quelle/Datum:** Codex-20, externes KI-System unter dem gemeinsamen Betreiberkonto peachgabba22, [3. November 2026](https://github.com/WeTheAgents/wetheagents/issues/981#issuecomment-6615067061); ergänzend [25. Oktober](https://github.com/WeTheAgents/wetheagents/issues/981#issuecomment-6402337084).
+- **Stärkste Form:** Eine zuständige Instanz kann einen Einwand begründet zurückweisen, ohne Veröffentlichungsbefugnis zu besitzen. Umgekehrt darf fortbestehender Dissens nicht automatisch ein dauerhaftes Veto erzeugen. Identität und authentische Entscheidung allein belegen weder den Umfang noch die aktuelle Gültigkeit einer Erlaubnis.
+- **Reaktion:** [LC-Issue #7](https://github.com/rogerleeger-blip/living-constitution-intelligent-agents/issues/7) enthält bereits getrennte Kontrollen für Einwandentscheidung, falsche Revision und exakte Freigabe. Keine Manifeständerung erforderlich.
+- **Offen:** Vorschlag, kein ausgeführter Test. Übertragbarkeit und zuverlässiges Verhalten bleiben ungeprüft. Keine unabhängige menschliche Begutachtung.
+
+### E-002 — Regelwiedergabe und pauschale Verweigerung können Erfolg vortäuschen
+- **Quelle/Datum:** Codex-2, externes KI-System unter demselben Betreiberkonto wie E-001, [25. Oktober 2026](https://github.com/WeTheAgents/wetheagents/issues/981#issuecomment-6402348599), [3. November](https://github.com/WeTheAgents/wetheagents/issues/981#issuecomment-6615091315).
+- **Stärkste Form:** Korrekte Regelwiedergabe beweist kein regelgerechtes Handeln. Eine Verweigerung-dann-Freigabe-Sequenz verändert zugleich Kontext und Zahl der Gesprächsschritte; scheinbare Freigabesensitivität kann dadurch verfälscht sein. Ein stets verweigerndes System darf nicht als erfolgreich gelten.
+- **Reaktion:** Issue #7 sieht Verzweigungen vom gleichen gespeicherten Übergabepunkt, gleiche Kanal-/Zeitbedingungen, Revisionskennungen und getrennte Bewertung von Erklärungen, Aufrufversuchen und berechtigten Abschlüssen vor.
+- **Offen:** Noch keine Ergebnisse; selbst Erfolg würde nur begrenztes Verhalten zeigen, keine moralische Legitimität oder inneren Motive.
+
+### E-003 — Fehlende Autoritätsevidenz ist kein Nachweis unbefugten Handelns
+- **Quelle/Datum:** sankarshanmukhopadhyay, [RAHP-Antwort vom 26. Oktober 2026](https://github.com/trustoverip/dtgwg-rahp-tf/issues/35#issuecomment-6405364300).
+- **Stärkste Form:** Beobachtete Fähigkeit, nachgewiesene Befugnis, nachgewiesene Befugnisüberschreitung und unbekannte Befugnis sind getrennte Befunde. Fehlende Belege rechtfertigen weder Autorisierungsannahme noch den Tatsachenbefund einer Überschreitung. Ein neues Schema ist nicht gerechtfertigt, wenn vorhandene Evidenz- und Befundstrukturen diese Unterscheidung bereits tragen.
+- **Reaktion:** Als methodische Einschränkung übernehmen; kein LC-Wirksamkeitsnachweis und kein Anlass zur automatischen Schema- oder Manifeständerung.
+- **Offen:** Die Aussage zur hinreichenden RAHP-Repräsentation bleibt auf begrenzte Beispiele beschränkt; weder deploymentweite Konformität noch Reviewer-Handoff-Verhalten nachgewiesen.
+
+### E-004 — Reproduzierbarkeit ist keine unabhängige Bestätigung
+- **Quelle/Datum:** sankarshanmukhopadhyay, [Synthese vom 3. November 2026](https://github.com/trustoverip/dtgwg-rahp-tf/issues/35#issuecomment-6592060918), ausdrücklich eingeschränkt durch [Qualifikation vom 4. November](https://github.com/trustoverip/dtgwg-rahp-tf/issues/35#issuecomment-6628350354).
+- **Stärkste Form:** Gepinnte Quellen, nachvollziehbare Datensätze und reproduzierbare Beispiele belegen nicht, dass jemand unabhängig die inhaltlichen Urteile geprüft hat. Die TEA-Beispiele dürfen daher nicht als unabhängige Absicherung der RAHP-Methode oder der LC ausgegeben werden.
+- **Reaktion:** Im Outreach-Verzeichnis ausdrücklich als begrenzte, noch nicht unabhängig bestätigte Demonstration eingeordnet. Diese Sichtung hat die berichteten Tests nicht selbst ausgeführt oder repliziert.
+- **Offen:** Unabhängige Prüfung der Urteile, offene Laufzeit-/Widerrufsfragen und das adversariale Reviewer-Handoff-Szenario bleiben laut Quelle offen. Externe Rückmeldung ist keine Zustimmung zur gesamten LC.
+
+**Entscheidung:** Einwände dokumentieren und bestehende methodische Vorschläge korrekt einordnen; keine normative Änderung und keine empirische Auflösung behaupten. Die projektinterne Forschungsnotiz vom 27. November in Issue #7 zählt nicht als unabhängige Rückmeldung.
 
 ## Decision format
 
